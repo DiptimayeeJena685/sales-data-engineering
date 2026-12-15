@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,category,quantity,unit_price
+O001,C001,2026-01-05,Books,2,12.50
+O002,C002,2026-01-08,Electronics,1,120.00
+O003,C003,2026-01-11,Books,3,10.00
+O004,C001,2026-02-02,Home,2,25.00
+O005,C004,2026-02-10,Electronics,2,75.00
+O006,C002,2026-02-14,Home,1,18.99
+O007,C999,2026-02-15,Books,1,9.99
+O008,C003,2026-02-16,Books,0,10.00
+O001,C001,2026-01-05,Books,2,12.50
+O009,C004,invalid,Home,1,15.00
